@@ -61,7 +61,7 @@ class TestModernFeatures(unittest.TestCase):
             "Query Builder",
             "Steady",
             "Data Quality Check Platform",
-            "Hobby Habit (Hobby Tracker)",
+            "HobbyHabbit (Hobby Tracker)",
             "Hobby Heroes",
         ]
         for title in project_titles:
@@ -93,11 +93,11 @@ class TestModernFeatures(unittest.TestCase):
             "Steady is a private repo and should not expose a public GitHub link",
         )
         self.assertEqual(
-            projects_section.locator('a[aria-label="Launch Hobby Habit App"]').get_attribute("href"),
+            projects_section.locator('a[aria-label="Launch HobbyHabbit App"]').get_attribute("href"),
             "/hobby-habit/",
         )
         self.assertEqual(
-            projects_section.locator('a[aria-label="Open Hobby Habit Hub"]').get_attribute("href"),
+            projects_section.locator('a[aria-label="Open HobbyHabbit Hub"]').get_attribute("href"),
             "/hub?launch=1",
         )
         self.assertEqual(
@@ -163,7 +163,7 @@ class TestModernFeatures(unittest.TestCase):
         self.assertTrue(self.page.locator("#panel-csv").is_visible())
         self.assertTrue(self.page.locator("#csv-raw-textarea").is_visible())
 
-        # Verify Hobby Habit Studio Showcase UI has all 3 interactive capability tabs and readable layout/contrast
+        # Verify HobbyHabbit Studio Showcase UI has all 3 interactive capability tabs and readable layout/contrast
         hh_studio_path = self.repo_root / "hobby-habit" / "index.html"
         self.assertTrue(hh_studio_path.exists())
         self.page.goto(hh_studio_path.as_uri())
@@ -183,7 +183,7 @@ class TestModernFeatures(unittest.TestCase):
         )
         self.assertEqual(hh_styles["backColor"], "rgb(255, 255, 255)")
         self.assertNotEqual(hh_styles["hubBg"], hh_styles["hubColor"])
-        self.assertTrue(hh_styles["kpisSameRow"], "Hobby Habit 4 KPI cards must sit in a single row on desktop")
+        self.assertTrue(hh_styles["kpisSameRow"], "HobbyHabbit 4 KPI cards must sit in a single row on desktop")
 
     def test_accessibility_landmarks_and_json_ld(self):
         """Verify semantic landmarks, skip link, JSON-LD Person schema, and custom Bootstrap bundle."""

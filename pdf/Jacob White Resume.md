@@ -51,7 +51,7 @@ Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Tec
 * **Query Builder:** Declarative Python SQL compiler (**71+ dialects**, AST safety validation, row/column security governor, MCP server) and embeddable React visual query builder for safe, zero-raw-SQL exploration. [GitHub](https://github.com/Jacob-white/Query-Builder)  
 * **Steady:** Discreet, online-first multi-addiction & sobriety recovery tracker (**Kotlin/Jetpack Compose, FastAPI, PostgreSQL, PWA**) featuring hybrid offline sync, 13 curated wellness timelines, SOS toolkit, and AES-256-GCM encrypted snapshots. [Visit Site](https://steadyhabbit.com)  
 * **Data Quality Check Platform:** Built an automated SQL and Python validation tool on GCP to check 50+ business rules across 5 client databases, catching bad data before it hit production.  
-* **Hobby Habit:** Personal web app built with **Django, React, PostgreSQL, and Docker** for tracking shared hobby goals and milestones with friends. [Visit Site](https://hobbyhabbit.com)
+* **HobbyHabbit:** Personal web app built with **Django, React, PostgreSQL, and Docker** for tracking shared hobby goals and milestones with friends. [Visit Site](https://hobbyhabbit.com)
 
 ## **EDUCATION & CERTIFICATIONS**
 
