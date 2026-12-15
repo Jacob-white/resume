@@ -221,6 +221,29 @@ class TestModernFeatures(unittest.TestCase):
             self.assertEqual(sp_img.get_attribute("alt"), "SalesPage Technologies Logo")
             self.assertTrue(sp_img.evaluate("img => img.naturalWidth > 0"))
 
+    def test_curated_certifications_rendered(self):
+        """Verify the 7 curated certification badges and LinkedIn link are rendered in #education."""
+        edu_section = self.page.locator("#education")
+        expected_certs = [
+            "Generative AI Leader (Google Cloud)",
+            "Google Cloud Fundamentals: Core Infrastructure",
+            "Intro to Snowflake for Devs, Data Scientists & Data Engineers",
+            "Google AI Essentials",
+            "Google Prompting Essentials",
+            "Create a High-Performing Team (Google)",
+            "Client Needs and Software Requirements",
+        ]
+        for cert in expected_certs:
+            self.assertTrue(
+                edu_section.locator(f".badge:has-text('{cert}')").is_visible(),
+                f"Expected certification badge '{cert}' to be visible",
+            )
+        linkedin_link = edu_section.locator('a[href="https://www.linkedin.com/in/jake-white-95606632/details/certifications/"]')
+        self.assertTrue(linkedin_link.is_visible())
+        rel_attr = linkedin_link.get_attribute("rel") or ""
+        self.assertIn("noopener", rel_attr)
+        self.assertIn("noreferrer", rel_attr)
+
 
 if __name__ == "__main__":
     unittest.main()

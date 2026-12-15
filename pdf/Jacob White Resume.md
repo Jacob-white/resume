@@ -56,4 +56,4 @@ Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Tec
 ## **EDUCATION & CERTIFICATIONS**
 
 * **B.S. in Physics & B.S. in Applied Mathematics** | Western Michigan University, Kalamazoo, MI (April 2019)
-* **Certifications:** Gen AI: Navigate the Landscape, Introduction to AI, Client Needs and Software Requirements.
+* **Certifications:** Generative AI Leader (Google Cloud), Google Cloud Fundamentals: Core Infrastructure (Google Cloud), Intro to Snowflake for Devs, Data Scientists & Data Engineers (Snowflake), Google AI Essentials (Google), Client Needs and Software Requirements (Coursera).
