@@ -4,7 +4,7 @@
 
 ## **PROFESSIONAL SUMMARY**
 
-Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Technologies) working with asset management data, CRM integrations, and internal tooling. I work across the gap between client teams and engineering—writing technical specs, untangling messy institutional data feeds, and building Python, SQL, Rust, and React tools when off-the-shelf workflows fall short.
+Business Analyst with 7+ years of experience at Synfinii (formerly SalesPage Technologies) working with asset management data, CRM integrations, and internal tooling. I work across the gap between client teams and engineering—writing technical specs, untangling messy institutional data feeds, and building Python, SQL, Rust, and React tools when off-the-shelf workflows fall short.
 
 ## **SKILLS**
 
@@ -31,7 +31,7 @@ Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Tec
 * **Client Migrations:** Moved 3 major institutional clients off legacy feeds onto modern data sources, automating manual tracking steps and cutting recurring operational work by **89%**.  
 * **Data Audits:** Ran technical audits on client sales and marketing data pipelines, fixing matching and reporting gaps across key accounts.
 
-**Associate Solution Analyst** | *January 2020 – January 2023*
+**Associate Solution Analyst** | *July 2019 – January 2023*
 
 * **Nuveen Upgrade:** Led the technical scoping and requirements for Nuveen's platform upgrade and custom Salesforce CRM integration.  
 * **Client Training & Onboarding:** Onboarded institutional clients onto the SalesPage Enterprise Platform and trained user teams on data quality and day-to-day workflows.  
