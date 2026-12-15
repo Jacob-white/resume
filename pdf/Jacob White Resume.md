@@ -8,7 +8,7 @@ Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Tec
 
 ## **SKILLS**
 
-* **Languages:** SQL (PostgreSQL, SQL Server, DuckDB), Python (Pandas, NumPy, FastAPI, Django), Rust (PyO3), TypeScript, React, HTML/CSS.  
+* **Languages:** SQL (PostgreSQL, SQL Server, DuckDB), Python (Pandas, NumPy, FastAPI, Django), Rust (PyO3), Kotlin (Jetpack Compose), TypeScript, React, HTML/CSS.  
 * **Tools & Platforms:** Salesforce CRM, Google Cloud Platform (GCP), Apache Airflow, Alteryx, Docker, Git/GitHub.  
 * **Domain & Analysis:** Technical Requirements (PRDs & User Stories), Master Data Management (MDM), Entity Resolution, Asset Management Distribution Data (Discovery Data, FinTrx, AdvizorPro, SEC Form ADV/13F, FINRA BrokerCheck), Client Onboarding.
 
@@ -46,11 +46,12 @@ Business Analyst with 6+ years of experience at Synfinii (formerly SalesPage Tec
 
 ## **PROJECTS**
 
-* **Canonic MDM (Firm Association Platform):** Built a Master Data Management platform (**PostgreSQL, Django, React, Airflow**) that pulls public SEC, FINRA BrokerCheck, DTCC/NSCC, and GLEIF filings to match and classify **57,000+ financial firms** and **699,000+ licensed reps**.  
-* **Entity Standardizer:** Open-source Python and Rust (**PyO3**) library for cleaning, cross-healing, and deduplicating company names, people, physical addresses, and phone numbers without paid third-party APIs. [GitHub](https://github.com/Jacob-white/Entity-Standardizer)  
-* **Query Builder:** Python SQL compiler and React visual query builder that lets users explore tables and build multi-dialect queries safely without writing raw SQL. [GitHub](https://github.com/Jacob-white/Query-Builder)  
+* **Canonic MDM (Firm Association Platform):** Built a Master Data Management platform (**PostgreSQL, Django, React, Airflow**) that pulls public SEC, FINRA BrokerCheck, DTCC/NSCC, and GLEIF filings across **85 DAGs** to match and classify **91,000+ financial firms** and **780,000+ licensed reps**.  
+* **Entity Standardizer:** Open-source Python and Rust (**PyO3**) 6-pillar standardization and **Fellegi-Sunter EM** entity resolution engine across **249 ISO-3166-1 countries**, with FastAPI/Web Workbench, MCP server, and DuckDB/Polars integration without paid third-party APIs. [GitHub](https://github.com/Jacob-white/Entity-Standardizer)  
+* **Query Builder:** Declarative Python SQL compiler (**71+ dialects**, AST safety validation, row/column security governor, MCP server) and embeddable React visual query builder for safe, zero-raw-SQL exploration. [GitHub](https://github.com/Jacob-white/Query-Builder)  
+* **Steady:** Discreet, online-first multi-addiction & sobriety recovery tracker (**Kotlin/Jetpack Compose, FastAPI, PostgreSQL, PWA**) featuring hybrid offline sync, 13 curated wellness timelines, SOS toolkit, and AES-256-GCM encrypted snapshots. [Visit Site](https://steadyhabbit.com)  
 * **Data Quality Check Platform:** Built an automated SQL and Python validation tool on GCP to check 50+ business rules across 5 client databases, catching bad data before it hit production.  
-* **Hobby Habit:** Personal web app built with **Django, PostgreSQL, and Docker** for tracking shared hobby goals and milestones with friends. [Visit Site](https://hobbyhabit.com)
+* **Hobby Habit:** Personal web app built with **Django, React, PostgreSQL, and Docker** for tracking shared hobby goals and milestones with friends. [Visit Site](https://hobbyhabbit.com)
 
 ## **EDUCATION & CERTIFICATIONS**
 

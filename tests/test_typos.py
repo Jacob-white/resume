@@ -44,7 +44,7 @@ class TestTypos(unittest.TestCase):
         # Check for correct URL if a URL is present
         # Resume markdown might not have the URL, but if it does, it should be correct.
         if "http" in content and "hobby" in content.lower():
-            self.assertIn("https://hobbyhabit.com", content, "Missing correct URL 'https://hobbyhabit.com' in Jacob White Resume.md")
+            self.assertIn("https://hobbyhabbit.com", content, "Missing correct URL 'https://hobbyhabbit.com' in Jacob White Resume.md")
 
     def test_resume_pdf_hobby_habit(self):
         """Verify 'Hobby Habit' spelling in compiled Jacob White Resume.pdf."""

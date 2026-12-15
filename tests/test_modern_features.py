@@ -51,7 +51,7 @@ class TestModernFeatures(unittest.TestCase):
         self.assertEqual(self.page.locator('meta[name="color-scheme"]').get_attribute("content"), "light dark")
 
     def test_projects_rendered(self):
-        """Verify all 6 portfolio projects and live app / GitHub links are rendered."""
+        """Verify all 7 portfolio projects and live app / GitHub links are rendered."""
         projects_section = self.page.locator("#projects")
         self.assertTrue(projects_section.is_visible())
 
@@ -59,6 +59,7 @@ class TestModernFeatures(unittest.TestCase):
             "Canonic MDM (Firm Association Platform)",
             "Entity Standardizer",
             "Query Builder",
+            "Steady",
             "Data Quality Check Platform",
             "Hobby Habit (Hobby Tracker)",
             "Hobby Heroes",
@@ -81,6 +82,15 @@ class TestModernFeatures(unittest.TestCase):
         self.assertEqual(
             projects_section.locator('a[aria-label="Launch Query Builder App"]').get_attribute("href"),
             "/query-builder/",
+        )
+        self.assertEqual(
+            projects_section.locator('a[aria-label="Launch Steady App"]').get_attribute("href"),
+            "https://steadyhabbit.com/",
+        )
+        self.assertEqual(
+            projects_section.locator('a[aria-label="View Steady on GitHub"]').count(),
+            0,
+            "Steady is a private repo and should not expose a public GitHub link",
         )
         self.assertEqual(
             projects_section.locator('a[aria-label="Launch Hobby Habit App"]').get_attribute("href"),
